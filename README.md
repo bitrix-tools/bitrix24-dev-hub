@@ -7,6 +7,7 @@
 - [SDK и библиотеки](#sdk-и-библиотеки)
   - [PHP SDK](#php-sdk)
   - [JavaScript/Node.js SDK](#javascriptnodejs-sdk)
+  - [Python SDK](#python-sdk)
 - [UI-инструменты](#ui-инструменты)
   - [Bitrix24 UI Kit](#bitrix24-ui-kit)
   - [Дизайн-токены](#дизайн-токены)
@@ -28,6 +29,12 @@
 - **b24jssdk**: Официальный JavaScript SDK для REST API Bitrix24, работает в браузере и Node.js. Использует современные возможности JavaScript и превосходит устаревшую библиотеку BX24.JS.
 
   [Репозиторий на GitHub](https://github.com/bitrix24/b24jssdk). Подробнее — в [документации](https://bitrix-tools.github.io/b24jssdk/)
+
+### Python SDK
+
+- **b24pydk**: Официальная библиотека на Python для работы REST API Битрикс24 (beta-версия). Поддерживает как OAuth-токены, так и входящие вебхуки, включая автообновление токенов. Позволяет вызывать любые методы API, включая Batch-запросы, через универсальный класс. 
+
+  [GitHub Repository](https://github.com/bitrix24/b24pysdk). 
 
 ## UI-инструменты
 
